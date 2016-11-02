@@ -1,0 +1,1 @@
+Willkommen zum Open Knowledge Österreich Wiki!
